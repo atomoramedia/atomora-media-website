@@ -9,19 +9,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="canonical" href="https://atomoramedia.co.in/" />
-<meta name="robots" content="index, follow" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Atomora Media" />
-<meta property="og:title" content="Atomora Media — Small Content. Big Impact." />
-<meta property="og:description" content="Atomora Media — Jamshedpur-based creative agency for reels, graphic design, social media, professional shoots, Meta Ads and SEO." />
-<meta property="og:url" content="https://atomoramedia.co.in/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Atomora Media — Small Content. Big Impact." />
-<meta name="twitter:description" content="Jamshedpur-based creative agency for reels, graphic design, social media, professional shoots, Meta Ads and SEO." />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Atomora Media","slogan":"Small content. Big impact.","url":"https://atomoramedia.co.in/","address":{"@type":"PostalAddress","addressLocality":"Jamshedpur","addressRegion":"Jharkhand","addressCountry":"IN"},"sameAs":["https://instagram.com/atomora.media"]}
-</script>
 <title>Atomora Media — Small Content. Big Impact.</title>
 <style>
   :root{
@@ -612,29 +599,6 @@
   .foot a{color:var(--muted);text-decoration:none;padding:8px 2px;min-height:42px;display:inline-flex;align-items:center;transition:color .2s ease}
   .foot a:hover{color:var(--cyan)}
 
-  /* floating WhatsApp */
-  .wa-float{
-    position:fixed;right:18px;z-index:60;
-    bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);
-    display:inline-flex;align-items:center;gap:10px;text-decoration:none;
-    background:linear-gradient(145deg,#25c05f,#159a4c);color:#fff;font-weight:650;letter-spacing:-.01em;
-    padding:14px 20px;min-height:54px;border-radius:999px;border:1px solid rgba(255,255,255,.22);
-    box-shadow:0 16px 38px rgba(31,170,85,.38),inset 0 1px 0 rgba(255,255,255,.22);
-    transition:transform .22s var(--ease),filter .22s ease;
-  }
-  .wa-float::before{
-    content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;
-    border:2px solid rgba(37,192,95,.55);animation:waPing 2.6s ease-out infinite;
-  }
-  @keyframes waPing{
-    0%{transform:scale(1);opacity:.8}
-    70%,100%{transform:scale(1.16,1.32);opacity:0}
-  }
-  .wa-float svg{width:22px;height:22px;position:relative}
-  .wa-float span{position:relative}
-  .wa-float:hover{transform:translateY(-2px);filter:brightness(1.05)}
-  .wa-float:active{transform:scale(.97)}
-
   @media (max-width:960px){
     .hero{padding:64px 0 72px}
     .hero-grid{grid-template-columns:1fr;gap:52px}
@@ -697,10 +661,6 @@
     .contact-actions .btn{flex:1 1 100%}
     .price-card{padding:34px 25px;border-radius:28px}
     .contact-box{padding:52px 22px;border-radius:30px}
-    .wa-float span{display:none}
-    .wa-float{padding:15px;border-radius:50%}
-    .wa-float::before{animation-name:waPingRound}
-    @keyframes waPingRound{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(1.45);opacity:0}}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
@@ -708,7 +668,7 @@
       animation-duration:.001s !important;animation-iteration-count:1 !important;
       transition-duration:.001s !important;transition-delay:0s !important;
     }
-    .marquee-track,.aurora span,.grid-overlay,.orbit-ring,.float-badge,.slot .frame svg,.wa-float::before{animation:none !important}
+    .marquee-track,.aurora span,.grid-overlay,.orbit-ring,.float-badge,.slot .frame svg{animation:none !important}
     #snow{display:none}
     .js-reveal .reveal{opacity:1;transform:none}
     .hero .anim,.hero .logo-frame{animation:none;opacity:1;transform:none}
@@ -1154,7 +1114,6 @@
   .service.open .service-more-pad{transition:opacity .55s ease .12s,transform .55s var(--ease-lux) .12s,visibility 0s}
   .btn{transition:transform .35s var(--ease-lux),box-shadow .35s ease,border-color .35s ease,background .35s ease,filter .35s ease}
   .btn::after{transition:transform .9s var(--ease-lux)}
-  .wa-float::before{animation-duration:3.6s}
 
   /* --- intro: a 4–5s cinematic reveal --- */
   #intro{
@@ -1392,7 +1351,478 @@
   @media (prefers-reduced-motion:reduce){
     #dot-cover{display:none}
   }
+
+  /* ===== Calmer glow, less clutter =====
+     Same pitch-black / pure-blue identity, camera-film layer kept
+     light: softer halos, quieter shadows, more breathing space. */
+  body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  .aurora{opacity:.34}
+  .hero::before,.hero::after{opacity:.42}
+  .hero{padding:72px 0 80px}
+  .grad-text{filter:none}
+  .eyebrow::before{box-shadow:0 0 8px rgba(0,102,255,.55)}
+  .btn-grad{box-shadow:0 10px 24px rgba(0,102,255,.22)}
+  .btn-grad:hover{box-shadow:0 14px 30px rgba(0,102,255,.28)}
+  .service-cta{box-shadow:0 9px 20px rgba(0,102,255,.22)}
+  .service-cta:hover{box-shadow:0 12px 26px rgba(0,102,255,.26)}
+  .brand-mark{box-shadow:0 8px 20px rgba(0,102,255,.14)}
+  .logo-frame{box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 30px rgba(0,102,255,.13)}
+  .logo-frame::before{opacity:.45}
+  .amark-lg{filter:drop-shadow(0 8px 18px rgba(0,102,255,.28))}
+  .orbit-ring{border-color:rgba(56,182,255,.34);box-shadow:0 0 18px rgba(56,182,255,.10),inset 0 0 18px rgba(0,102,255,.07)}
+  .orbit-ring .planet{box-shadow:0 0 14px rgba(56,182,255,.75)}
+  .orbit-ring .planet2{box-shadow:0 0 11px rgba(56,182,255,.7)}
+  .hero-reel{opacity:.07}
+  .vf-focus{display:none}
+  .vf-c{border-color:rgba(255,255,255,.5)}
+  .marquee{padding:24px 0}
+  .marquee::before,.marquee::after{opacity:.26}
+  .marquee-track i{box-shadow:0 0 7px rgba(0,102,255,.5)}
+  .film-divider::before,.film-divider::after{opacity:.24}
+  .film-divider .tape-reel{opacity:.55}
+  section{padding:104px 0}
+  .sec-head{margin-bottom:42px}
+  .services{gap:16px}
+  .service{padding:30px}
+  .service::after{display:none}
+  .service .num{box-shadow:none}
+  .service.open{box-shadow:0 16px 38px rgba(0,0,0,.28)}
+  @keyframes flashCard{
+    0%,100%{box-shadow:inset 0 1px 0 rgba(255,255,255,.055)}
+    25%,60%{box-shadow:0 0 0 1.5px rgba(56,182,255,.55),0 14px 34px rgba(0,102,255,.14)}
+  }
+  .slot .frame{background:radial-gradient(240px 150px at 50% 42%,rgba(0,102,255,.10),transparent 70%),#000}
+  .slot .frame::before{border-color:rgba(56,182,255,.16)}
+  .slot .frame svg{box-shadow:0 12px 28px rgba(0,0,0,.22)}
+  .cam-meta{display:none}
+  .step::before{opacity:.45}
+  .step::after{opacity:.4}
+  .step .take{display:none}
+  .price-card{background:radial-gradient(420px 280px at 92% 0%,rgba(0,102,255,.11),transparent 68%),#000}
+  .price-card::after{opacity:.45}
+  .contact-box{background:radial-gradient(680px 360px at 50% -80px,rgba(0,71,214,.15),transparent 72%),#000}
+  .contact-orbit{opacity:.5}
+  .contact-orbit .planet{box-shadow:0 0 11px rgba(56,182,255,.7)}
+  .contact-mark{box-shadow:0 16px 38px rgba(0,102,255,.18)}
+  #progress{height:2px;opacity:.75}
+  /* intro glow softened too, reveal itself unchanged */
+  #intro{background:radial-gradient(980px 660px at 50% 46%,rgba(0,102,255,.11),transparent 66%),#000}
+  @keyframes introHalo{
+    from{opacity:.34;transform:translate(-50%,-50%) scale(.95)}
+    to{opacity:.62;transform:translate(-50%,-50%) scale(1.05)}
+  }
+  .intro-orbit{border-color:rgba(56,182,255,.36);box-shadow:0 0 30px rgba(56,182,255,.10),inset 0 0 30px rgba(0,102,255,.07)}
+  .intro-orbit .planet{box-shadow:0 0 22px rgba(56,182,255,.8),0 0 52px rgba(0,102,255,.45)}
+  .intro-orbit .planet2{box-shadow:0 0 17px rgba(56,182,255,.75),0 0 40px rgba(0,102,255,.4)}
+  .intro-mark svg{filter:drop-shadow(0 14px 30px rgba(0,102,255,.32)) drop-shadow(0 0 34px rgba(56,182,255,.18))}
+
+  /* ===== Stats band: 3+ years / 30+ clients ===== */
+  .stats-band{border-bottom:1px solid var(--line)}
+  .stats-grid{display:grid;grid-template-columns:1fr 1fr}
+  .stat{padding:44px 24px;text-align:center}
+  .stat + .stat{border-left:1px solid var(--line)}
+  .stat-num{display:block;font-family:var(--font-display);font-weight:700;
+    font-size:clamp(3rem,7vw,4.6rem);line-height:1;letter-spacing:-.03em;color:#fff}
+  .stat-plus{color:#38b6ff}
+  .stat-label{display:block;margin-top:12px;color:var(--muted);font-size:1rem;font-weight:550;letter-spacing:.01em}
+
+  /* ===== Industries + futuristic Jamshedpur map ===== */
+  .industries-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:22px;align-items:stretch}
+  .map-panel{position:relative;border:1px solid rgba(56,182,255,.26);border-radius:28px;overflow:hidden;
+    background:#01040c;box-shadow:0 24px 56px rgba(0,0,0,.42)}
+  .map-panel .cam-corner{width:22px;height:22px;border-color:rgba(159,212,255,.65);z-index:3}
+  .map-panel .cam-corner.tl{top:14px;left:14px}.map-panel .cam-corner.tr{top:14px;right:14px}
+  .map-panel .cam-corner.bl{bottom:14px;left:14px}.map-panel .cam-corner.br{bottom:14px;right:14px}
+  .map-chip{position:absolute;top:18px;left:50%;transform:translateX(-50%);z-index:3;white-space:nowrap;
+    font-size:.68rem;letter-spacing:.26em;color:#cfe8ff;padding:7px 14px;border-radius:999px;
+    border:1px solid rgba(56,182,255,.32);background:rgba(0,0,0,.55);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .city-map{display:block;width:100%;height:100%;min-height:420px}
+  .map-pin .pin-pulse{transform-box:fill-box;transform-origin:center;opacity:.75;
+    animation:pinPulse 3.4s ease-out infinite}
+  .map-pin .pin-pulse.d2{animation-delay:1.1s}
+  .map-pin .pin-pulse.d3{animation-delay:2.2s}
+  @keyframes pinPulse{
+    0%{transform:scale(1);opacity:.75}
+    70%,100%{transform:scale(2.15);opacity:0}
+  }
+  .map-pin .pin-core{transition:fill .3s ease}
+  .map-pin.active .pin-core{fill:#38b6ff}
+  .industry-list{display:grid;gap:16px}
+  .industry{display:flex;gap:20px;align-items:flex-start;text-decoration:none;cursor:pointer;
+    border:1px solid var(--line);border-radius:24px;padding:28px;background:#000;
+    transition:transform .3s var(--ease),border-color .3s ease;-webkit-tap-highlight-color:transparent}
+  .industry:hover,.industry:focus-visible{transform:translateY(-3px);border-color:rgba(56,182,255,.5)}
+  .industry-icon{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;
+    color:#7cc9ff;border:1px solid rgba(56,182,255,.30);background:rgba(0,102,255,.07)}
+  .industry-icon svg{width:26px;height:26px}
+  .industry-body{flex:1;min-width:0}
+  .industry-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+  .industry-top b{font-family:var(--mono);font-size:.74rem;letter-spacing:.24em;color:#7cc9ff;font-weight:600}
+  .industry-go{color:var(--cyan);opacity:0;transform:translate(-4px,4px);
+    transition:opacity .25s ease,transform .25s ease}
+  .industry:hover .industry-go,.industry:focus-visible .industry-go{opacity:1;transform:none}
+  .industry h3{font-size:1.42rem;font-weight:650;letter-spacing:-.025em;margin-bottom:7px}
+  .industry p{margin:0;color:var(--muted);line-height:1.68;font-size:.99rem}
+  .js-reveal .industry.in:hover{transform:translateY(-3px)}
+  .js-reveal .industry.done{transition:transform .3s var(--ease),border-color .3s ease}
+
+  /* ===== Public-figure event placeholders ===== */
+  .events-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
+  .events-side{display:grid;gap:20px}
+  .event-frame{position:relative;border:1px solid var(--line);border-radius:26px;overflow:hidden;
+    display:grid;place-items:center;min-height:230px;padding:34px 24px;
+    background:radial-gradient(360px 220px at 50% 44%,rgba(0,102,255,.09),transparent 72%),#000}
+  .event-main{min-height:100%}
+  .event-frame .cam-corner{border-color:rgba(255,255,255,.45)}
+  .event-play{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;color:#fff;
+    border:1px solid rgba(159,212,255,.45);background:rgba(0,102,255,.14)}
+  .event-play svg{width:28px;height:28px;margin-left:4px}
+  .event-icon{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;color:#cfe8ff;
+    border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.035)}
+  .event-icon svg{width:28px;height:28px}
+  .event-label{position:absolute;left:0;right:0;bottom:22px;text-align:center;
+    font-size:.7rem;letter-spacing:.26em;color:rgba(207,232,255,.72);padding:0 16px}
+  .events-note{color:var(--muted);margin:26px 0 0;line-height:1.7}
+  .events-note a{color:var(--cyan);font-weight:650}
+
+  @media (max-width:960px){
+    .industries-grid{grid-template-columns:1fr}
+    .city-map{min-height:0;height:auto}
+    .events-grid{grid-template-columns:1fr}
+    .event-main{min-height:300px}
+  }
+  @media (max-width:640px){
+    section{padding:72px 0}
+    .hero{padding:48px 0 60px}
+    .stat{padding:32px 12px}
+    .stat-label{font-size:.92rem}
+    .map-chip{font-size:.6rem;letter-spacing:.18em;top:14px}
+    .industry{padding:24px 20px;gap:16px}
+    .industry-icon{width:46px;height:46px;border-radius:14px}
+    .event-frame{min-height:200px;border-radius:22px}
+    .event-main{min-height:260px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .map-pin .pin-pulse{animation:none !important;opacity:.35}
+  }
+
+  /* ===== Static design gallery (Work) ===== */
+  .gallery-filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+  .gallery-filters button{
+    font-family:var(--font);font-size:.92rem;font-weight:600;color:var(--muted-strong);
+    padding:10px 18px;min-height:44px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:rgba(255,255,255,.035);
+    -webkit-tap-highlight-color:transparent;
+    transition:color .22s ease,border-color .22s ease,background .22s ease,transform .22s var(--ease);
+  }
+  .gallery-filters button:hover{color:#fff;border-color:rgba(56,182,255,.55);transform:translateY(-1px)}
+  .gallery-filters button.active{
+    color:#fff;border-color:transparent;
+    background:linear-gradient(120deg,#1a8cff,#0066ff 60%,#0047d6);
+    box-shadow:0 10px 24px rgba(0,102,255,.28);
+  }
+  .gallery-filters button .count{opacity:.72;font-weight:550;margin-left:5px;font-size:.84em}
+  .design-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .design{
+    position:relative;display:block;width:100%;padding:0;margin:0;cursor:pointer;text-align:left;
+    border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#000;
+    font-family:var(--font);color:#fff;-webkit-tap-highlight-color:transparent;
+    box-shadow:0 18px 44px rgba(0,0,0,.38);
+    transition:transform .35s var(--ease),border-color .3s ease,box-shadow .3s ease;
+  }
+  .design:hover,.design:focus-visible{
+    transform:translateY(-5px);border-color:rgba(56,182,255,.55);
+    box-shadow:0 26px 56px rgba(0,0,0,.5),0 0 0 1px rgba(56,182,255,.18),0 14px 36px rgba(0,102,255,.14);
+  }
+  .design:active{transform:translateY(-2px) scale(.99)}
+  .design img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .6s var(--ease)}
+  .design.tall img{object-fit:contain;background:#000}
+  .design:hover img{transform:scale(1.045)}
+  .design::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:44%;pointer-events:none;
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.82));
+  }
+  .design-meta{position:absolute;left:16px;right:52px;bottom:14px;z-index:2;display:block}
+  .design-client{
+    display:block;font-family:var(--mono);font-size:.66rem;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;color:#9fd4ff;margin-bottom:3px;
+  }
+  .design-title{display:block;font-size:1.02rem;font-weight:650;letter-spacing:-.015em;line-height:1.3}
+  .design-zoom{
+    position:absolute;right:12px;bottom:12px;z-index:2;width:36px;height:36px;border-radius:50%;
+    display:grid;place-items:center;color:#fff;
+    border:1px solid rgba(255,255,255,.34);background:rgba(0,0,0,.45);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    opacity:0;transform:translateY(4px);
+    transition:opacity .25s ease,transform .25s var(--ease),background .25s ease;
+  }
+  .design-zoom svg{width:16px;height:16px}
+  .design:hover .design-zoom,.design:focus-visible .design-zoom{opacity:1;transform:none;background:rgba(0,102,255,.55)}
+  .design[hidden]{display:none}
+  @keyframes designPop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+  .design.pop{animation:designPop .45s var(--ease) backwards}
+  .js-reveal .design.in:hover{transform:translateY(-5px)}
+  .js-reveal .design.done{transition:transform .35s var(--ease),border-color .3s ease,box-shadow .3s ease}
+  .work-soon-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+  .work-soon-grid .slot{min-height:0;padding:20px}
+  .work-soon-grid .slot .frame{min-height:104px;margin-bottom:16px}
+  .work-soon-grid .slot .frame svg{width:58px;height:58px;padding:15px}
+  .gallery-note{color:var(--muted);margin:26px 0 0;line-height:1.7}
+  .gallery-note a{color:var(--cyan);font-weight:650}
+
+  /* ===== Design lightbox ===== */
+  html.lb-lock,html.lb-lock body{overflow:hidden}
+  .lightbox{
+    position:fixed;inset:0;z-index:120;display:grid;place-items:center;
+    padding:20px 76px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:rgba(0,0,0,.93);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    opacity:0;visibility:hidden;transition:opacity .3s ease,visibility 0s linear .3s;
+  }
+  .lightbox[hidden]{display:none}
+  .lightbox.open{opacity:1;visibility:visible;transition:opacity .3s ease}
+  .lightbox figure{margin:0;text-align:center;max-width:100%}
+  .lightbox img{
+    width:auto;max-width:min(92vw,620px);max-height:calc(100dvh - 168px);
+    margin-inline:auto;border-radius:16px;border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 34px 90px rgba(0,0,0,.65),0 0 60px rgba(0,102,255,.12);
+    transform:scale(.96);transition:transform .35s var(--ease);
+  }
+  .lightbox.open img{transform:none}
+  .lightbox figcaption{margin-top:16px;line-height:1.45}
+  .lb-client{font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.24em;
+    text-transform:uppercase;color:#9fd4ff}
+  .lb-title{display:block;font-size:1.14rem;font-weight:650;letter-spacing:-.015em;margin-top:3px}
+  .lb-count{font-family:var(--mono);font-size:.78rem;letter-spacing:.2em;color:var(--muted);margin-top:6px;display:block}
+  .lb-btn{
+    position:absolute;z-index:2;width:48px;height:48px;border-radius:50%;cursor:pointer;
+    display:grid;place-items:center;color:#fff;padding:0;
+    border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.05);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    -webkit-tap-highlight-color:transparent;
+    transition:background .22s ease,border-color .22s ease,transform .22s var(--ease);
+  }
+  .lb-btn:hover{background:rgba(0,102,255,.5);border-color:rgba(56,182,255,.7);transform:scale(1.06)}
+  .lb-btn svg{width:20px;height:20px}
+  .lb-close{top:18px;right:18px}
+  .lb-prev{left:16px;top:50%;margin-top:-24px}
+  .lb-next{right:16px;top:50%;margin-top:-24px}
+  @media (max-width:960px){
+    .design-grid{gap:14px}
+  }
+  @media (max-width:760px){
+    .design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .work-soon-grid{grid-template-columns:1fr}
+    .lightbox{padding:16px 14px calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .lightbox img{max-height:calc(100dvh - 218px)}
+    .lb-prev,.lb-next{top:auto;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));margin-top:0}
+    .lb-prev{left:calc(50% - 58px)}
+    .lb-next{right:calc(50% - 58px)}
+    .design-title{font-size:.94rem}
+    .design-meta{left:13px;bottom:12px}
+    .design-zoom{opacity:1;transform:none;width:32px;height:32px;right:10px;bottom:10px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .design.pop{animation:none}
+    .design:hover img{transform:none}
+    .lightbox img{transform:none}
+  }
+
+  /* ===== Video gallery (Work): UGC / AI Concept / Food & Hospitality ===== */
+  .video-subhead{margin-top:76px;margin-bottom:30px;max-width:46rem}
+  .video-subhead h3{
+    font-size:clamp(1.9rem,4vw,2.7rem);font-weight:670;line-height:1.1;
+    letter-spacing:-.04em;margin:16px 0 12px;
+  }
+  .video-subhead p{color:var(--muted);margin:0;font-size:1.04rem;line-height:1.72}
+  .video-filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:30px}
+  .video-filters button{
+    font-family:var(--font);font-size:.92rem;font-weight:600;color:var(--muted-strong);
+    padding:10px 18px;min-height:44px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:rgba(255,255,255,.035);
+    -webkit-tap-highlight-color:transparent;
+    transition:color .22s ease,border-color .22s ease,background .22s ease,transform .22s var(--ease);
+  }
+  .video-filters button:hover{color:#fff;border-color:rgba(56,182,255,.55);transform:translateY(-1px)}
+  .video-filters button.active{
+    color:#fff;border-color:transparent;
+    background:linear-gradient(120deg,#1a8cff,#0066ff 60%,#0047d6);
+    box-shadow:0 10px 24px rgba(0,102,255,.28);
+  }
+  .video-filters button .count{opacity:.72;font-weight:550;margin-left:5px;font-size:.84em}
+  .video-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .video-card{
+    position:relative;display:block;width:100%;padding:0;margin:0;cursor:pointer;text-align:left;
+    border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#000;
+    font-family:var(--font);color:#fff;-webkit-tap-highlight-color:transparent;
+    box-shadow:0 18px 44px rgba(0,0,0,.38);
+    transition:transform .35s var(--ease),border-color .3s ease,box-shadow .3s ease;
+  }
+  .video-card:hover,.video-card:focus-visible{
+    transform:translateY(-5px);border-color:rgba(56,182,255,.55);
+    box-shadow:0 26px 56px rgba(0,0,0,.5),0 0 0 1px rgba(56,182,255,.18),0 14px 36px rgba(0,102,255,.14);
+  }
+  .video-card:active{transform:translateY(-2px) scale(.99)}
+  .video-card img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;transition:transform .6s var(--ease)}
+  .video-card:hover img{transform:scale(1.045)}
+  .video-card::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:46%;pointer-events:none;
+    background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));
+  }
+  .video-card::before{
+    content:"";position:absolute;inset:0 0 auto 0;height:26%;z-index:1;pointer-events:none;
+    background:linear-gradient(180deg,rgba(0,0,0,.45),transparent);
+  }
+  .video-cat{
+    position:absolute;top:12px;left:12px;z-index:2;
+    font-family:var(--mono);font-size:.62rem;font-weight:600;letter-spacing:.18em;
+    text-transform:uppercase;color:#cfe8ff;padding:6px 10px;border-radius:999px;
+    border:1px solid rgba(56,182,255,.45);background:rgba(0,0,0,.52);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  }
+  .video-dur{
+    position:absolute;top:12px;right:12px;z-index:2;
+    font-family:var(--mono);font-size:.7rem;font-weight:600;letter-spacing:.08em;
+    color:#fff;padding:6px 9px;border-radius:999px;
+    border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.52);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  }
+  .video-play{
+    position:absolute;left:50%;top:50%;z-index:2;width:64px;height:64px;margin:-32px 0 0 -32px;
+    border-radius:50%;display:grid;place-items:center;color:#fff;
+    border:1px solid rgba(159,212,255,.55);background:rgba(0,102,255,.34);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    box-shadow:0 16px 38px rgba(0,0,0,.4),0 0 34px rgba(0,102,255,.30);
+    transition:transform .35s var(--ease),background .25s ease,box-shadow .25s ease;
+  }
+  .video-play svg{width:24px;height:24px;margin-left:3px}
+  .video-card:hover .video-play,.video-card:focus-visible .video-play{
+    transform:scale(1.12);background:rgba(0,102,255,.62);
+    box-shadow:0 18px 42px rgba(0,0,0,.45),0 0 46px rgba(56,182,255,.5);
+  }
+  .video-meta{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;display:block}
+  .video-client{
+    display:block;font-family:var(--mono);font-size:.66rem;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;color:#9fd4ff;margin-bottom:3px;
+  }
+  .video-title{display:block;font-size:1.02rem;font-weight:650;letter-spacing:-.015em;line-height:1.3}
+  .video-card[hidden]{display:none}
+  .video-card.pop{animation:designPop .45s var(--ease) backwards}
+  .js-reveal .video-card.in:hover{transform:translateY(-5px)}
+  .js-reveal .video-card.done{transition:transform .35s var(--ease),border-color .3s ease,box-shadow .3s ease}
+
+  /* Professional Shoots placeholder: one wide, slim card under the videos */
+  .work-soon-grid{grid-template-columns:1fr;margin-top:22px}
+  .work-soon-grid .slot{
+    display:grid;grid-template-columns:190px 1fr auto;grid-template-rows:auto auto;
+    align-items:center;column-gap:28px;padding:20px 26px;
+  }
+  .work-soon-grid .slot .frame{grid-row:1/3;min-height:118px;margin-bottom:0}
+  .work-soon-grid .slot h3{align-self:end;margin-bottom:4px}
+  .work-soon-grid .slot p{align-self:start}
+  .work-soon-grid .slot .soon-row{
+    grid-column:3;grid-row:1/3;flex-direction:column;align-items:flex-end;
+    justify-content:center;gap:10px;margin-top:0;
+  }
+
+  /* ===== Video lightbox ===== */
+  .video-lightbox{z-index:121}
+  .video-lightbox figure{display:flex;flex-direction:column;align-items:center}
+  .video-lightbox video{
+    display:block;width:min(92vw,430px,calc((100dvh - 210px)*9/16));aspect-ratio:9/16;
+    background:#000;border-radius:18px;border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 34px 90px rgba(0,0,0,.65),0 0 60px rgba(0,102,255,.14);
+    transform:scale(.96);transition:transform .35s var(--ease);
+  }
+  .video-lightbox.open video{transform:none}
+  @media (max-width:960px){
+    .video-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  }
+  @media (max-width:760px){
+    .video-subhead{margin-top:60px}
+    .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .video-title{font-size:.94rem}
+    .video-meta{left:13px;right:13px;bottom:12px}
+    .video-play{width:54px;height:54px;margin:-27px 0 0 -27px}
+    .video-play svg{width:20px;height:20px}
+    .video-cat{font-size:.56rem;letter-spacing:.14em;top:10px;left:10px;padding:5px 8px}
+    .video-dur{top:10px;right:10px;padding:5px 7px}
+    .work-soon-grid .slot{display:flex;padding:20px}
+    .work-soon-grid .slot .frame{width:100%;margin-bottom:16px}
+    .work-soon-grid .slot .soon-row{flex-direction:row;align-items:center;margin-top:18px;width:100%}
+    .video-lightbox video{width:min(94vw,calc((100dvh - 252px)*9/16))}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .video-card.pop{animation:none}
+    .video-card:hover img{transform:none}
+    .video-lightbox video{transform:none}
+  }
+
+  /* ===== Minimal hero: centred text, rotating oval orbit behind =====
+     No logo, no wordmark in the top section — just the tagline and a
+     short line in the middle, with the same oval + glowing dots from
+     the intro turning slowly in the background. */
+  .hero-min{
+    padding:clamp(104px,17vh,168px) 0 clamp(104px,17vh,168px);
+    text-align:center;
+  }
+  .hero-halo{
+    position:absolute;left:50%;top:50%;z-index:0;pointer-events:none;
+    width:min(84vmin,640px);aspect-ratio:1;border-radius:50%;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle,rgba(0,102,255,.16),rgba(56,182,255,.06) 52%,transparent 70%);
+    filter:blur(28px);
+  }
+  .hero-orbit-wrap{
+    position:absolute;inset:0;z-index:0;display:grid;place-items:center;pointer-events:none;
+    animation:heroOrbitIn 1.9s var(--ease-lux) backwards;
+  }
+  @keyframes heroOrbitIn{from{opacity:0;transform:scale(.86)}to{opacity:1;transform:scale(1)}}
+  .hero-orbit{
+    position:relative;width:min(1120px,148vw);aspect-ratio:2.35/1;border-radius:50%;
+    border:1px solid rgba(56,182,255,.36);
+    box-shadow:0 0 34px rgba(56,182,255,.10),inset 0 0 34px rgba(0,102,255,.07);
+    animation:heroOrbitSpin 36s linear infinite;will-change:transform;
+  }
+  @keyframes heroOrbitSpin{from{transform:rotate(-14deg)}to{transform:rotate(346deg)}}
+  .hero-orbit .planet{
+    position:absolute;right:-9px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%,#fff 0 18%,#9fd4ff 38%,#0066ff 72%);
+    box-shadow:0 0 22px rgba(56,182,255,.85),0 0 52px rgba(0,102,255,.5);
+  }
+  .hero-orbit .planet2{
+    position:absolute;left:-6px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%,#fff 0 18%,#9fd4ff 40%,#0066ff 74%);
+    box-shadow:0 0 17px rgba(56,182,255,.8),0 0 40px rgba(0,102,255,.45);
+  }
+  .hero-center{
+    position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;
+  }
+  .hero-min h1{font-size:clamp(3.4rem,8vw,6.4rem);margin:26px 0 24px}
+  .hero-min p.lead{max-width:38rem;margin:0 auto}
+  @media (max-width:640px){
+    .hero-min{padding:84px 0 92px}
+    .hero-min h1{font-size:clamp(3.1rem,15.5vw,4.4rem);margin-top:22px}
+    .hero-orbit{width:168vw}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .hero-orbit,.hero-orbit-wrap{animation:none !important}
+  }
 </style>
+<link rel="canonical" href="https://atomoramedia.co.in/" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Atomora Media" />
+<meta property="og:title" content="Atomora Media — Small Content. Big Impact." />
+<meta property="og:description" content="Atomora Media — Jamshedpur-based creative agency for reels, graphic design, social media, professional shoots, Meta Ads and SEO." />
+<meta property="og:url" content="https://atomoramedia.co.in/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Atomora Media — Small Content. Big Impact." />
+<meta name="twitter:description" content="Jamshedpur-based creative agency for reels, graphic design, social media, professional shoots, Meta Ads and SEO." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Atomora Media","slogan":"Small content. Big impact.","url":"https://atomoramedia.co.in/","address":{"@type":"PostalAddress","addressLocality":"Jamshedpur","addressRegion":"Jharkhand","addressCountry":"IN"},"sameAs":["https://instagram.com/atomora.media"]}
+</script>
 </head>
 <body>
 
@@ -1515,7 +1945,7 @@
       <nav aria-label="Sections">
         <a href="#services" data-nav="services">Services</a>
         <a href="#work" data-nav="work">Work</a>
-        <a href="#clients" data-nav="clients">Clients</a>
+        <a href="#industries" data-nav="industries">Industries</a>
         <a href="#pricing" data-nav="pricing">Pricing</a>
         <a href="#contact" data-nav="contact">Contact</a>
       </nav>
@@ -1524,7 +1954,7 @@
     <nav class="mobile-nav" aria-label="Sections">
       <a href="#services" data-nav="services">Services</a>
       <a href="#work" data-nav="work">Work</a>
-      <a href="#clients" data-nav="clients">Clients</a>
+      <a href="#industries" data-nav="industries">Industries</a>
       <a href="#pricing" data-nav="pricing">Pricing</a>
       <a href="#contact" data-nav="contact">Contact</a>
     </nav>
@@ -1533,60 +1963,40 @@
 
 <main id="top">
 
-  <!-- HERO -->
-  <div class="hero">
-    <span class="tape-reel hero-reel" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span>
-    <span class="tape-reel hero-reel-sm rev" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span>
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow anim d1">Creative agency · Jamshedpur</span>
-        <h1>
-          <span class="line anim d2">Small content.</span>
-          <span class="line grad-text anim d3">Big impact.</span>
-        </h1>
-        <p class="lead anim d4">Atomora Media helps local brands get noticed — with scroll-stopping <strong>reels</strong>, sharp <strong>design</strong>, professional <strong>shoots</strong>, and ads &amp; SEO that bring real enquiries.</p>
-        <div class="cta-row anim d5">
-          <a class="btn btn-grad" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20want%20to%20grow%20my%20brand." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
-            Chat on WhatsApp
-          </a>
-          <a class="btn btn-ghost" href="https://instagram.com/atomora.media" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg>
-            @Atomora.media
-          </a>
-        </div>
-        <ul class="chips anim d6">
-          <li><a href="#clients"><b>●</b> Based in Jamshedpur <span class="go" aria-hidden="true">→</span></a></li>
-          <li><a href="#services" data-expand="service-reels">Reels &amp; Shoots <span class="go" aria-hidden="true">→</span></a></li>
-          <li><a href="#services" data-expand="service-meta-ads">Meta Ads <span class="go" aria-hidden="true">→</span></a></li>
-          <li><a href="#services" data-expand="service-seo">SEO <span class="go" aria-hidden="true">→</span></a></li>
-        </ul>
-      </div>
-      <div class="logo-frame" id="logoFrame">
-        <div class="brand-panel" role="img" aria-label="Atomora Media logo — a bold pure-blue geometric A with a white dot, tagline Small Content. Big Impact.">
-          <div class="panel-lockup"><svg class="amark amark-lg" viewBox="0 0 100 96" aria-hidden="true"><path d="M50 4 L96 92 H76 L50 38 L24 92 H4 Z" fill="#0066ff"/><circle cx="50" cy="78" r="9" fill="#ffffff"/></svg><div class="panel-name">ATOMORA</div>
-            <div class="panel-sub">M E D I A</div>
-            <div class="panel-rule"></div>
-            <div class="panel-tag">Small content. Big impact.</div>
-          </div>
-          <div class="viewfinder" aria-hidden="true">
-            <span class="vf-c tl"></span><span class="vf-c tr"></span><span class="vf-c bl"></span><span class="vf-c br"></span>
-            <div class="vf-top"><span class="rec"><i></i>REC</span><span class="js-tc">00:00:12:08</span></div>
-            <div class="vf-focus"><span class="ring"></span><b></b></div>
-            <div class="vf-bottom"><span>4K · 24 FPS</span><span class="vf-hide">ISO 400 · f/1.8</span><span>ATOMORA CAM</span></div>
-          </div>
-        </div>
-        <div class="orbit-ring" aria-hidden="true"><span class="planet"></span><span class="planet2"></span></div>
-        <a class="float-badge badge-reels" href="#services" data-expand="service-reels"><span class="dot" aria-hidden="true"></span>Reels that stop the scroll</a>
-        <a class="float-badge badge-ads" href="#services" data-expand="service-meta-ads"><span class="dot" aria-hidden="true"></span>Meta Ads ↗</a>
-        <div class="logo-tag">ATOMORA <span>MEDIA</span></div>
-      </div>
+  <!-- HERO: minimal — centred text over the rotating oval orbit -->
+  <div class="hero hero-min">
+    <div class="hero-halo" aria-hidden="true"></div>
+    <div class="hero-orbit-wrap" aria-hidden="true">
+      <div class="hero-orbit"><span class="planet"></span><span class="planet2"></span></div>
+    </div>
+    <div class="wrap hero-center">
+      <span class="eyebrow anim d1">Creative agency · Jamshedpur</span>
+      <h1>
+        <span class="line anim d2">Small content.</span>
+        <span class="line grad-text anim d3">Big impact.</span>
+      </h1>
+      <p class="lead anim d4">Helping local brands get noticed — with scroll-stopping reels, sharp design, professional shoots, and ads &amp; SEO that bring real enquiries.</p>
     </div>
   </div>
 
   <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+
+  <!-- STATS -->
+  <div class="stats-band" aria-label="Atomora Media in numbers">
+    <div class="wrap stats-grid">
+      <div class="stat reveal">
+        <span class="stat-num">3<span class="stat-plus">+</span></span>
+        <span class="stat-label">Years of serving clients</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num">30<span class="stat-plus">+</span></span>
+        <span class="stat-label">Clients worked with</span>
+      </div>
+    </div>
   </div>
 
   <!-- SERVICES -->
@@ -1703,33 +2113,121 @@
     </div>
   </section>
 
-  <!-- WORK (samples coming soon) -->
+  <!-- WORK: static design gallery -->
   <section id="work">
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="eyebrow">Our work</span>
-        <h2>Fresh work, <span class="grad-text">landing soon</span></h2>
-        <p>We are putting together our latest reels, designs and shoot highlights. This space is reserved for them — check back shortly, or tap a card and ask us on WhatsApp and we will share recent work directly.</p>
+        <h2>Designs that <span class="grad-text">stop the scroll</span></h2>
+        <p>A selection of static creatives designed for the brands we work with. Filter by client, and tap any design to see it full-size.</p>
       </div>
-      <div class="work-grid">
-        <a class="slot reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20please%20share%20your%20recent%20reels%20and%20videos." target="_blank" rel="noopener" aria-label="Reels and Videos — coming soon. Ask on WhatsApp to see recent work">
-          <div class="frame"><span class="cam-corner tl"></span><span class="cam-corner tr"></span><span class="cam-corner bl"></span><span class="cam-corner br"></span><span class="cam-label"><i></i>REC · CAM 01</span><span class="cam-meta l">4K</span><span class="cam-meta js-tc">00:00:12:08</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
-          </div>
-          <h3>Reels &amp; Videos</h3>
-          <p>Short-form edits and brand reels will appear here.</p>
-          <div class="soon-row"><span class="soon">Coming soon</span><span class="ask">Ask to see work <span aria-hidden="true">→</span></span></div>
-        </a>
-        <a class="slot reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20please%20share%20your%20recent%20graphic%20design%20work." target="_blank" rel="noopener" aria-label="Graphic Design — coming soon. Ask on WhatsApp to see recent work">
-          <div class="frame"><span class="cam-corner tl"></span><span class="cam-corner tr"></span><span class="cam-corner bl"></span><span class="cam-corner br"></span><span class="cam-label"><i></i>REC · CAM 02</span><span class="cam-meta l">DESIGN</span><span class="cam-meta js-tc">00:00:12:08</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5"/><circle cx="9" cy="9" r="2"/><path d="M21 15.5 16 10.5 5 21.5"/></svg>
-          </div>
-          <h3>Graphic Design</h3>
-          <p>Posters, posts and brand creatives will appear here.</p>
-          <div class="soon-row"><span class="soon">Coming soon</span><span class="ask">Ask to see work <span aria-hidden="true">→</span></span></div>
-        </a>
+      <div class="gallery-filters reveal" role="group" aria-label="Filter designs by client">
+        <button type="button" class="active" data-filter="all" aria-pressed="true">All designs<span class="count">8</span></button>
+        <button type="button" data-filter="umami" aria-pressed="false">Umami Rooftop<span class="count">5</span></button>
+        <button type="button" data-filter="quench" aria-pressed="false">Quench<span class="count">1</span></button>
+        <button type="button" data-filter="gaurav" aria-pressed="false">Gaurav Sales<span class="count">1</span></button>
+        <button type="button" data-filter="rama" aria-pressed="false">Rama Enterprises<span class="count">1</span></button>
+      </div>
+      <div class="design-grid">
+        <button type="button" class="design reveal" data-client="umami" data-client-name="Umami Rooftop" data-title="Fine Dining Experience" aria-label="View Umami Rooftop design, Fine Dining Experience, full size">
+          <img src="assets/img-804e2ddc.jpg" alt="Umami Rooftop static design: Fine Dining Experience, a candlelit table set for dinner" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Umami Rooftop</span><span class="design-title">Fine Dining Experience</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design reveal" data-client="umami" data-client-name="Umami Rooftop" data-title="Tandoori Chicken" aria-label="View Umami Rooftop design, Tandoori Chicken, full size">
+          <img src="assets/img-7a5bdea7.jpg" alt="Umami Rooftop static design: Tandoori Chicken — smoky, spiced, irresistible" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Umami Rooftop</span><span class="design-title">Tandoori Chicken</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design reveal" data-client="umami" data-client-name="Umami Rooftop" data-title="Raksha Bandhan" aria-label="View Umami Rooftop design, Raksha Bandhan, full size">
+          <img src="assets/img-bc7ec066.jpg" alt="Umami Rooftop static design: Happy Raksha Bandhan — bring your sister for a lovely treat" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Umami Rooftop</span><span class="design-title">Raksha Bandhan</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design reveal" data-client="umami" data-client-name="Umami Rooftop" data-title="Soya Chap" aria-label="View Umami Rooftop design, Soya Chap, full size">
+          <img src="assets/img-5b8f79a1.jpg" alt="Umami Rooftop static design: Soya Chap, juicy and flavorful" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Umami Rooftop</span><span class="design-title">Soya Chap</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design reveal" data-client="umami" data-client-name="Umami Rooftop" data-title="An Unforgettable Evening" aria-label="View Umami Rooftop design, An Unforgettable Evening, full size">
+          <img src="assets/img-87cfb1f8.jpg" alt="Umami Rooftop static design: crafted flavors, warm lighting, beautiful company" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Umami Rooftop</span><span class="design-title">An Unforgettable Evening</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design reveal" data-client="quench" data-client-name="Quench Restro-Lounge" data-title="Double the Craving" aria-label="View Quench Restro-Lounge design, Double the Craving, full size">
+          <img src="assets/img-ff050bf5.jpg" alt="Quench Restro-Lounge static design: Double the Craving — crispy konjee vegetable and Dilli-6 butter chicken tikka" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Quench Restro-Lounge</span><span class="design-title">Double the Craving</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design reveal" data-client="gaurav" data-client-name="Gaurav Sales" data-title="Happy Chhath Puja" aria-label="View Gaurav Sales design, Happy Chhath Puja, full size">
+          <img src="assets/img-20e30379.jpg" alt="Gaurav Sales static design: Happy Chhath Puja — capture every precious moment with your brand-new phone" width="1080" height="1350" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Gaurav Sales</span><span class="design-title">Happy Chhath Puja</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button type="button" class="design tall reveal" data-client="rama" data-client-name="Rama Enterprises" data-title="Scratch Resistant" aria-label="View Rama Enterprises design, Scratch Resistant, full size">
+          <img src="assets/img-4e88ef69.jpg" alt="Rama Enterprises static design: endless play without a scratch of doubt — scratch resistant flooring" width="1080" height="1440" loading="lazy" decoding="async" />
+          <span class="design-meta"><span class="design-client">Rama Enterprises</span><span class="design-title">Scratch Resistant</span></span>
+          <span class="design-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+      </div>
+      <div class="video-subhead reveal">
+        <span class="eyebrow">Reels &amp; videos</span>
+        <h3>Watch the <span class="grad-text">work move</span></h3>
+        <p>Presenter-led UGC, AI concept films and cinematic food reels — sorted by the kind of video each brand needed. Filter by category, and tap any video to watch it with sound.</p>
+      </div>
+      <div class="video-filters reveal" role="group" aria-label="Filter videos by category">
+        <button type="button" class="active" data-vfilter="all" aria-pressed="true">All videos<span class="count">7</span></button>
+        <button type="button" data-vfilter="ugc" aria-pressed="false">UGC<span class="count">3</span></button>
+        <button type="button" data-vfilter="ai" aria-pressed="false">AI Concept<span class="count">3</span></button>
+        <button type="button" data-vfilter="food" aria-pressed="false">Food &amp; Hospitality<span class="count">1</span></button>
+      </div>
+      <div class="video-grid">
+        <button type="button" class="video-card reveal" data-category="ugc" data-category-name="UGC" data-client-name="Bodylyn Gym" data-title="Free Sunday Gym Access" data-video="assets/video-0a032298.mp4" data-poster="assets/img-535563e1.jpg" aria-label="Play UGC video for Bodylyn Gym: Free Sunday Gym Access">
+          <img src="assets/img-535563e1.jpg" alt="Bodylyn Gym UGC reel poster: presenter holding dumbbells with Free Gym text" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">UGC</span><span class="video-dur">0:35</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Bodylyn Gym</span><span class="video-title">Free Sunday Gym Access</span></span>
+        </button>
+        <button type="button" class="video-card reveal" data-category="ugc" data-category-name="UGC" data-client-name="Rama Enterprises" data-title="Ghar Ko Pinterest Jaisa" data-video="assets/video-792a5da8.mp4" data-poster="assets/img-f757c424.jpg" aria-label="Play UGC video for Rama Enterprises: Ghar Ko Pinterest Jaisa">
+          <img src="assets/img-f757c424.jpg" alt="Rama Enterprises UGC reel poster: presenter introducing the store on the street outside" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">UGC</span><span class="video-dur">0:36</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Rama Enterprises</span><span class="video-title">Ghar Ko Pinterest Jaisa</span></span>
+        </button>
+        <button type="button" class="video-card reveal" data-category="ugc" data-category-name="UGC" data-client-name="Adinath Jewellers · Dungarpur" data-title="Opening Announcement" data-video="assets/video-42a5e2a7.mp4" data-poster="assets/img-66eb1d6c.jpg" aria-label="Play UGC video for Adinath Jewellers, Dungarpur: Opening Announcement">
+          <img src="assets/img-66eb1d6c.jpg" alt="Adinath Jewellers UGC reel poster: presenter in a pink outfit by the lake in Dungarpur" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">UGC</span><span class="video-dur">0:23</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Adinath Jewellers · Dungarpur</span><span class="video-title">Opening Announcement</span></span>
+        </button>
+        <button type="button" class="video-card reveal" data-category="ai" data-category-name="AI Concept" data-client-name="Blooming Lotus" data-title="Animated Concept Film" data-video="assets/video-e5ef3edb.mp4" data-poster="assets/img-d742ad7a.jpg" aria-label="Play AI concept video for Blooming Lotus: Animated Concept Film">
+          <img src="assets/img-d742ad7a.jpg" alt="Blooming Lotus AI concept film poster: sketched guitarist figure playing an acoustic guitar" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">AI Concept</span><span class="video-dur">0:27</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Blooming Lotus</span><span class="video-title">Animated Concept Film</span></span>
+        </button>
+        <button type="button" class="video-card reveal" data-category="ai" data-category-name="AI Concept" data-client-name="Gaurav Sales" data-title="Ganesh &amp; Kartik at the Store" data-video="assets/video-5a3870c8.mp4" data-poster="assets/img-c91d0495.jpg" aria-label="Play AI concept video for Gaurav Sales: Ganesh and Kartik at the Store">
+          <img src="assets/img-c91d0495.jpg" alt="Gaurav Sales AI concept poster: young Ganesh character on a phone call inside the phone store" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">AI Concept</span><span class="video-dur">0:31</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Gaurav Sales</span><span class="video-title">Ganesh &amp; Kartik at the Store</span></span>
+        </button>
+        <button type="button" class="video-card reveal" data-category="ai" data-category-name="AI Concept" data-client-name="Rama Enterprises" data-title="Monsoon Waterproofing Film" data-video="assets/video-9d70ec27.mp4" data-poster="assets/img-0e958517.jpg" aria-label="Play AI concept video for Rama Enterprises: Monsoon Waterproofing Film">
+          <img src="assets/img-0e958517.jpg" alt="Rama Enterprises AI concept film poster: rain over a rooftop at night with a glowing protective line" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">AI Concept</span><span class="video-dur">0:36</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Rama Enterprises</span><span class="video-title">Monsoon Waterproofing Film</span></span>
+        </button>
+        <button type="button" class="video-card reveal" data-category="food" data-category-name="Food &amp; Hospitality" data-client-name="Umami Rooftop" data-title="Tandoori Chicken" data-video="assets/video-1519c567.mp4" data-poster="assets/img-c7bbbeb1.jpg" aria-label="Play food and hospitality video for Umami Rooftop: Tandoori Chicken">
+          <img src="assets/img-c7bbbeb1.jpg" alt="Umami Rooftop food reel poster: tandoori chicken skewer going into the tandoor" width="540" height="960" loading="lazy" decoding="async" />
+          <span class="video-cat">Food &amp; Hospitality</span><span class="video-dur">0:25</span>
+          <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="video-meta"><span class="video-client">Umami Rooftop</span><span class="video-title">Tandoori Chicken</span></span>
+        </button>
+      </div>
+      <div class="work-soon-grid">
         <a class="slot reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20please%20share%20your%20recent%20shoot%20highlights." target="_blank" rel="noopener" aria-label="Professional Shoots — coming soon. Ask on WhatsApp to see recent work">
-          <div class="frame"><span class="cam-corner tl"></span><span class="cam-corner tr"></span><span class="cam-corner bl"></span><span class="cam-corner br"></span><span class="cam-label"><i></i>REC · CAM 03</span><span class="cam-meta l">f/1.8</span><span class="cam-meta js-tc">00:00:12:08</span>
+          <div class="frame"><span class="cam-corner tl"></span><span class="cam-corner tr"></span><span class="cam-corner bl"></span><span class="cam-corner br"></span><span class="cam-label"><i></i>REC · CAM 02</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>
           </div>
           <h3>Professional Shoots</h3>
@@ -1737,27 +2235,193 @@
           <div class="soon-row"><span class="soon">Coming soon</span><span class="ask">Ask to see work <span aria-hidden="true">→</span></span></div>
         </a>
       </div>
+      <p class="gallery-note reveal">Want designs and reels like these for your brand? <a href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20want%20designs%20and%20reels%20like%20these%20for%20my%20brand." target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
     </div>
   </section>
 
+  <!-- Full-size design viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Design viewer" hidden>
+    <button type="button" class="lb-btn lb-close" aria-label="Close viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Previous design"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+    <figure>
+      <img id="lb-img" src="assets/img-804e2ddc.jpg" alt="" />
+      <figcaption>
+        <span class="lb-client" id="lb-client"></span>
+        <span class="lb-title" id="lb-title"></span>
+        <span class="lb-count" id="lb-count"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" aria-label="Next design"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+
+  <!-- Video viewer: plays with sound and controls, prev/next within the chosen category -->
+  <div class="lightbox video-lightbox" id="video-lightbox" role="dialog" aria-modal="true" aria-label="Video viewer" hidden>
+    <button type="button" class="lb-btn lb-close" aria-label="Close video viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Previous video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+    <figure>
+      <video id="vlb-video" controls playsinline preload="none" poster="assets/img-535563e1.jpg"></video>
+      <figcaption>
+        <span class="lb-client" id="vlb-client"></span>
+        <span class="lb-title" id="vlb-title"></span>
+        <span class="lb-count" id="vlb-count"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" aria-label="Next video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+
   <div class="film-divider" aria-hidden="true"><span class="fd-row"><span class="tape-reel " aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span><span>SHOOT · EDIT · POST · PROMOTE</span><span class="tape-reel rev" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span></span></div>
 
-  <!-- CLIENTS -->
-  <section id="clients">
+  <!-- INDUSTRIES WE SERVE -->
+  <section id="industries">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="eyebrow">Our clients</span>
-        <h2>Brands we work with in <span class="grad-text">Jamshedpur</span></h2>
-        <p>Local businesses that trust Atomora Media with their content and growth. Tap a brand to ask about work like theirs.</p>
+        <span class="eyebrow">Industries we serve</span>
+        <h2>Built for the brands shaping <span class="grad-text">Jamshedpur</span></h2>
+        <p>Three industries we know deeply — and the content, shoots and campaigns each one needs to grow. Tap an industry to start a conversation about yours.</p>
       </div>
-      <div class="client-grid">
-        <a class="client reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20saw%20you%20work%20with%20Umami.%20I%20want%20similar%20growth%20for%20my%20brand." target="_blank" rel="noopener" aria-label="Umami — ask on WhatsApp about work like theirs"><span>Umami</span><i class="go" aria-hidden="true">↗</i></a>
-        <a class="client reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20saw%20you%20work%20with%20Quench.%20I%20want%20similar%20growth%20for%20my%20brand." target="_blank" rel="noopener" aria-label="Quench — ask on WhatsApp about work like theirs"><span>Quench</span><i class="go" aria-hidden="true">↗</i></a>
-        <a class="client reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20saw%20you%20work%20with%20Gaurav%20Sales.%20I%20want%20similar%20growth%20for%20my%20brand." target="_blank" rel="noopener" aria-label="Gaurav Sales — ask on WhatsApp about work like theirs"><span>Gaurav Sales</span><i class="go" aria-hidden="true">↗</i></a>
-        <a class="client reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20saw%20you%20work%20with%20Eriksons.%20I%20want%20similar%20growth%20for%20my%20brand." target="_blank" rel="noopener" aria-label="Eriksons — ask on WhatsApp about work like theirs"><span>Eriksons</span><i class="go" aria-hidden="true">↗</i></a>
-        <a class="client reveal" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20saw%20you%20work%20with%20Rama%20Enterprises.%20I%20want%20similar%20growth%20for%20my%20brand." target="_blank" rel="noopener" aria-label="Rama Enterprises — ask on WhatsApp about work like theirs"><span>Rama Enterprises</span><i class="go" aria-hidden="true">↗</i></a>
+      <div class="industries-grid">
+        <div class="map-panel reveal" role="img" aria-label="Stylised futuristic blue map of Jamshedpur with glowing pins for real estate, hospitality and e-commerce">
+          <span class="cam-corner tl" aria-hidden="true"></span><span class="cam-corner tr" aria-hidden="true"></span><span class="cam-corner bl" aria-hidden="true"></span><span class="cam-corner br" aria-hidden="true"></span>
+          <span class="map-chip mono">JAMSHEDPUR · 22.80° N · 86.20° E</span>
+          <svg class="city-map" viewBox="0 0 800 560" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="riverGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#0066ff"/><stop offset="1" stop-color="#38b6ff"/>
+              </linearGradient>
+              <radialGradient id="mapGlow" cx=".5" cy=".48" r=".55">
+                <stop offset="0" stop-color="#0066ff" stop-opacity=".20"/>
+                <stop offset="1" stop-color="#0066ff" stop-opacity="0"/>
+              </radialGradient>
+              <pattern id="mapGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M40 0H0V40" fill="none" stroke="#38b6ff" stroke-opacity=".07"/>
+              </pattern>
+            </defs>
+            <rect width="800" height="560" fill="#01040c"/>
+            <rect width="800" height="560" fill="url(#mapGrid)"/>
+            <rect width="800" height="560" fill="url(#mapGlow)"/>
+            <!-- city blocks -->
+            <g fill="rgba(0,102,255,.05)" stroke="rgba(56,182,255,.10)">
+              <rect x="96" y="92" width="118" height="72" rx="6"/><rect x="238" y="70" width="92" height="58" rx="6"/>
+              <rect x="452" y="84" width="104" height="66" rx="6"/><rect x="600" y="210" width="120" height="78" rx="6"/>
+              <rect x="120" y="300" width="104" height="70" rx="6"/><rect x="470" y="330" width="96" height="62" rx="6"/>
+              <rect x="300" y="150" width="84" height="54" rx="6"/><rect x="636" y="64" width="92" height="56" rx="6"/>
+            </g>
+            <!-- radar rings over the city centre -->
+            <g fill="none" stroke="#38b6ff">
+              <circle cx="400" cy="272" r="72" stroke-opacity=".16"/>
+              <circle cx="400" cy="272" r="132" stroke-opacity=".11"/>
+              <circle cx="400" cy="272" r="196" stroke-opacity=".07"/>
+              <ellipse cx="400" cy="272" rx="308" ry="196" stroke-opacity=".30" stroke-dasharray="3 10"/>
+            </g>
+            <!-- river -->
+            <path d="M-20 448 C150 402 250 478 420 438 C580 400 690 344 820 392" fill="none" stroke="url(#riverGrad)" stroke-width="30" stroke-linecap="round" opacity=".16"/>
+            <path d="M-20 448 C150 402 250 478 420 438 C580 400 690 344 820 392" fill="none" stroke="#38b6ff" stroke-width="1.6" stroke-dasharray="2 7" opacity=".55"/>
+            <!-- road network -->
+            <g fill="none" stroke-linecap="round">
+              <path d="M40 520 C180 420 300 350 400 272 C500 195 620 150 770 96" stroke="#0066ff" stroke-width="3.4" opacity=".60"/>
+              <path d="M60 120 C200 190 310 230 400 272 C500 318 630 350 760 470" stroke="#0066ff" stroke-width="3" opacity=".50"/>
+              <path d="M400 24 C396 120 398 200 400 272 C402 350 410 440 430 540" stroke="#38b6ff" stroke-width="2.2" opacity=".42"/>
+              <path d="M24 300 C160 292 300 284 400 272 C520 258 660 250 780 262" stroke="#38b6ff" stroke-width="2" opacity=".36"/>
+              <path d="M170 540 C230 430 300 350 400 272 C470 218 540 140 585 40" stroke="#38b6ff" stroke-width="1.6" opacity=".30"/>
+              <path d="M90 60 C220 140 320 210 400 272 C480 334 580 420 660 530" stroke="#38b6ff" stroke-width="1.6" opacity=".28"/>
+              <path d="M215 355 L400 272 L585 150" stroke="#9fd4ff" stroke-width="1.4" stroke-dasharray="5 8" opacity=".55"/>
+            </g>
+            <!-- junction nodes -->
+            <g fill="#9fd4ff">
+              <circle cx="400" cy="272" r="3.4"/><circle cx="300" cy="232" r="2.6" opacity=".8"/>
+              <circle cx="512" cy="214" r="2.6" opacity=".8"/><circle cx="262" cy="330" r="2.6" opacity=".8"/>
+              <circle cx="560" cy="306" r="2.6" opacity=".8"/><circle cx="168" cy="196" r="2.6" opacity=".7"/>
+              <circle cx="648" cy="168" r="2.6" opacity=".7"/><circle cx="404" cy="140" r="2.6" opacity=".7"/>
+            </g>
+            <!-- locality labels -->
+            <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="3" fill="rgba(207,232,255,.52)">
+              <text x="352" y="244">BISTUPUR</text>
+              <text x="478" y="296">SAKCHI</text>
+              <text x="128" y="282">KADMA</text>
+              <text x="626" y="196">MANGO</text>
+              <text x="92" y="178">ADITYAPUR</text>
+              <text x="292" y="402">SONARI</text>
+              <text x="556" y="416" transform="rotate(-9 556 416)" fill="rgba(124,201,255,.65)">SUBARNAREKHA RIVER</text>
+            </g>
+            <!-- industry pins -->
+            <g class="map-pin" data-pin="real-estate">
+              <circle class="pin-pulse" cx="585" cy="150" r="21" fill="none" stroke="#38b6ff" stroke-width="1.6"/>
+              <circle class="pin-core" cx="585" cy="150" r="20" fill="#0066ff" stroke="#9fd4ff" stroke-width="1.4"/>
+              <text x="585" y="155" text-anchor="middle" font-family="Sora,sans-serif" font-size="13" font-weight="700" fill="#ffffff">01</text>
+              <text x="552" y="146" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.5" fill="#ffffff">REAL ESTATE</text>
+            </g>
+            <g class="map-pin" data-pin="hospitality">
+              <circle class="pin-pulse d2" cx="400" cy="272" r="21" fill="none" stroke="#38b6ff" stroke-width="1.6"/>
+              <circle class="pin-core" cx="400" cy="272" r="20" fill="#0066ff" stroke="#9fd4ff" stroke-width="1.4"/>
+              <text x="400" y="277" text-anchor="middle" font-family="Sora,sans-serif" font-size="13" font-weight="700" fill="#ffffff">02</text>
+              <text x="400" y="318" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.5" fill="#ffffff">HOSPITALITY</text>
+            </g>
+            <g class="map-pin" data-pin="ecommerce">
+              <circle class="pin-pulse d3" cx="215" cy="355" r="21" fill="none" stroke="#38b6ff" stroke-width="1.6"/>
+              <circle class="pin-core" cx="215" cy="355" r="20" fill="#0066ff" stroke="#9fd4ff" stroke-width="1.4"/>
+              <text x="215" y="360" text-anchor="middle" font-family="Sora,sans-serif" font-size="13" font-weight="700" fill="#ffffff">03</text>
+              <text x="248" y="351" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="2.5" fill="#ffffff">E-COMMERCE</text>
+            </g>
+          </svg>
+        </div>
+        <div class="industry-list">
+          <a class="industry reveal" data-industry="real-estate" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%27m%20in%20real%20estate%20and%20want%20content%20and%20ads%20for%20my%20properties." target="_blank" rel="noopener">
+            <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h3a1 1 0 0 1 1 1v11"/><path d="M2.5 21h19"/><path d="M8 7h2M8 11h2M8 15h2M12.5 7h.01M12.5 11h.01M12.5 15h.01"/></svg></span>
+            <span class="industry-body">
+              <span class="industry-top"><b>01</b><span class="industry-go" aria-hidden="true">↗</span></span>
+              <h3>Real Estate</h3>
+              <p>Property walkthroughs, launch reels and targeted ads that turn views into site visits and enquiries.</p>
+            </span>
+          </a>
+          <a class="industry reveal" data-industry="hospitality" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%27m%20in%20hospitality%20and%20want%20content%20and%20ads%20for%20my%20brand." target="_blank" rel="noopener">
+            <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16"/><path d="M5 17a7 7 0 0 1 14 0"/><path d="M12 10V8.5"/><circle cx="12" cy="7" r="1.2"/><path d="M2.5 20.5h19"/></svg></span>
+            <span class="industry-body">
+              <span class="industry-top"><b>02</b><span class="industry-go" aria-hidden="true">↗</span></span>
+              <h3>Hospitality</h3>
+              <p>Hotels, cafés and restaurants shot and styled to look irresistible — content that fills tables and rooms.</p>
+            </span>
+          </a>
+          <a class="industry reveal" data-industry="ecommerce" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20run%20an%20e-commerce%20brand%20and%20want%20content%20and%20ads%20that%20sell." target="_blank" rel="noopener">
+            <span class="industry-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg></span>
+            <span class="industry-body">
+              <span class="industry-top"><b>03</b><span class="industry-go" aria-hidden="true">↗</span></span>
+              <h3>E-commerce</h3>
+              <p>Product reels, launch creatives and campaigns built to turn scrollers into shoppers.</p>
+            </span>
+          </a>
+        </div>
       </div>
-      <p class="clients-note reveal">Your brand could be next on this wall — <a href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20want%20to%20grow%20my%20brand." target="_blank" rel="noopener">say hello on WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <!-- PUBLIC FIGURE EVENTS (media coming soon) -->
+  <section id="events" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Event coverage</span>
+        <h2>Public figures’ events, <span class="grad-text">covered up close</span></h2>
+        <p>From stage moments to crowd energy, we have covered events featuring public figures. Photos and films from those days are being curated for this space.</p>
+      </div>
+      <div class="events-grid">
+        <div class="event-frame event-main reveal">
+          <span class="cam-corner tl" aria-hidden="true"></span><span class="cam-corner tr" aria-hidden="true"></span><span class="cam-corner bl" aria-hidden="true"></span><span class="cam-corner br" aria-hidden="true"></span>
+          <span class="event-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          <span class="event-label mono">EVENT FILM · COMING SOON</span>
+        </div>
+        <div class="events-side">
+          <div class="event-frame reveal">
+            <span class="cam-corner tl" aria-hidden="true"></span><span class="cam-corner tr" aria-hidden="true"></span><span class="cam-corner bl" aria-hidden="true"></span><span class="cam-corner br" aria-hidden="true"></span>
+            <span class="event-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><circle cx="9" cy="9" r="2"/><path d="M21 15.5 16 10.5 5 21.5"/></svg></span>
+            <span class="event-label mono">EVENT PHOTOS · COMING SOON</span>
+          </div>
+          <div class="event-frame reveal">
+            <span class="cam-corner tl" aria-hidden="true"></span><span class="cam-corner tr" aria-hidden="true"></span><span class="cam-corner bl" aria-hidden="true"></span><span class="cam-corner br" aria-hidden="true"></span>
+            <span class="event-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg></span>
+            <span class="event-label mono">BEHIND THE SCENES · COMING SOON</span>
+          </div>
+        </div>
+      </div>
+      <p class="events-note reveal">Planning an event of your own? <a href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20want%20coverage%20for%20my%20event." target="_blank" rel="noopener">Ask us about event coverage</a>.</p>
     </div>
   </section>
 
@@ -1812,23 +2476,18 @@
         </details>
         <details>
           <summary>Can I see your recent work?</summary>
-          <p>Our portfolio section above is being updated with fresh samples. Until then, message us and we will happily share recent work directly.</p>
+          <p>Yes — scroll up to the <a href="#work">Work section</a> to see our latest static designs and reels, sorted by client and category. Tap any design to view it full-size, or any video to watch it with sound. Message us on WhatsApp and we will happily share more recent work, including shoot highlights.</p>
         </details>
       </div>
     </div>
   </section>
-
-  <div class="film-divider" aria-hidden="true"><span class="fd-row"><span class="tape-reel " aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span><span>ATOMORA MEDIA · 35MM · JAMSHEDPUR</span><span class="tape-reel rev" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span></span></div>
 
   <!-- CONTACT -->
   <section id="contact">
     <div class="wrap">
       <div class="contact-box reveal">
         <div class="contact-orbit" aria-hidden="true"><span class="planet"></span></div>
-        <span class="tape-reel contact-reel l" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span>
-        <span class="tape-reel contact-reel r rev" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3"><circle cx="100" cy="100" r="94" stroke-opacity=".9"/><circle cx="100" cy="100" r="80" stroke-opacity=".45" stroke-dasharray="4 7"/><circle cx="100" cy="46" r="24"/><circle cx="151" cy="127" r="24"/><circle cx="49" cy="127" r="24"/><circle cx="100" cy="100" r="17"/><circle cx="100" cy="100" r="5" fill="currentColor" stroke="none"/></svg></span>
         <div class="contact-mark"><svg class="amark" viewBox="0 0 100 96" aria-hidden="true"><path d="M50 4 L96 92 H76 L50 38 L24 92 H4 Z" fill="#0066ff"/><circle cx="50" cy="78" r="9" fill="#ffffff"/></svg></div>
-        <div><span class="rec-label"><i></i>REC · LET’S CREATE YOUR NEXT REEL</span></div>
         <h2>Ready to make<br><span class="grad-text">big impact?</span></h2>
         <p>Whether it is your first reel or a full month of content and ads — let us build something your customers cannot scroll past.</p>
         <div class="contact-actions">
@@ -1854,7 +2513,7 @@
     <span>
       <a href="#services">Services</a> ·
       <a href="#work">Work</a> ·
-      <a href="#clients">Clients</a> ·
+      <a href="#industries">Industries</a> ·
       <a href="#pricing">Pricing</a> ·
       <a href="https://instagram.com/atomora.media" target="_blank" rel="noopener">Instagram</a>
     </span>
@@ -1863,10 +2522,6 @@
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/918825376150?text=Hi%20Atomora%20Media%2C%20I%20want%20to%20grow%20my%20brand." target="_blank" rel="noopener" aria-label="Chat with Atomora Media on WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.25 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
-  <span>WhatsApp Us</span>
-</a>
 
 <script>
   (function () {
@@ -1924,7 +2579,7 @@
           if (e.isIntersecting) setActive(e.target.id);
         });
       }, { rootMargin: "-32% 0px -58% 0px" });
-      ["services", "work", "clients", "pricing", "contact"].forEach(function (id) {
+      ["services", "work", "industries", "pricing", "contact"].forEach(function (id) {
         var s = document.getElementById(id);
         if (s) sectionIO.observe(s);
       });
@@ -2065,7 +2720,7 @@
         snowCanvas.width = Math.round(snowW * dpr);
         snowCanvas.height = Math.round(snowH * dpr);
         sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        var count = Math.max(34, Math.min(90, Math.round(snowW / 16)));
+        var count = Math.max(26, Math.min(62, Math.round(snowW / 20)));
         flakes = [];
         for (var i = 0; i < count; i++) {
           var depth = Math.random(); /* 0 = far/small, 1 = near/large */
@@ -2077,7 +2732,7 @@
             sway: 8 + Math.random() * 16,    /* sideways wander, px */
             phase: Math.random() * Math.PI * 2,
             swaySpeed: 0.25 + Math.random() * 0.45,
-            alpha: 0.18 + depth * 0.44
+            alpha: 0.12 + depth * 0.32
           });
         }
       }
@@ -2104,6 +2759,230 @@
       window.addEventListener("resize", sizeSnow, { passive: true });
       window.requestAnimationFrame(drawSnow);
     }
+  })();
+</script>
+
+<script>
+  (function () {
+    "use strict";
+    /* Hovering / focusing an industry card lights up its pin on the map */
+    var pins = {};
+    document.querySelectorAll(".map-pin").forEach(function (pin) {
+      pins[pin.getAttribute("data-pin")] = pin;
+    });
+    document.querySelectorAll(".industry").forEach(function (card) {
+      var pin = pins[card.getAttribute("data-industry")];
+      if (!pin) return;
+      function on() { pin.classList.add("active"); }
+      function off() { pin.classList.remove("active"); }
+      card.addEventListener("mouseenter", on);
+      card.addEventListener("mouseleave", off);
+      card.addEventListener("focus", on);
+      card.addEventListener("blur", off);
+    });
+  })();
+</script>
+
+<script>
+  (function () {
+    "use strict";
+    /* Static design gallery: client filter + full-size lightbox */
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".design"));
+    var filterBtns = document.querySelectorAll(".gallery-filters button");
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var f = btn.getAttribute("data-filter");
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        var shown = 0;
+        cards.forEach(function (card) {
+          var show = f === "all" || card.getAttribute("data-client") === f;
+          card.hidden = !show;
+          card.classList.remove("pop");
+          if (show) {
+            card.classList.add("in");
+            void card.offsetWidth;
+            card.style.animationDelay = (shown * 0.06) + "s";
+            card.classList.add("pop");
+            shown++;
+          }
+        });
+      });
+    });
+
+    var lb = document.getElementById("lightbox");
+    if (!lb || !cards.length) return;
+    var lbImg = document.getElementById("lb-img");
+    var lbClient = document.getElementById("lb-client");
+    var lbTitle = document.getElementById("lb-title");
+    var lbCount = document.getElementById("lb-count");
+    var closeBtn = lb.querySelector(".lb-close");
+    var prevBtn = lb.querySelector(".lb-prev");
+    var nextBtn = lb.querySelector(".lb-next");
+    var current = 0;
+    var lastFocus = null;
+
+    function visibleCards() {
+      return cards.filter(function (c) { return !c.hidden; });
+    }
+    function show(i) {
+      var list = visibleCards();
+      if (!list.length) return;
+      current = (i + list.length) % list.length;
+      var card = list[current];
+      var img = card.querySelector("img");
+      lbImg.src = img.getAttribute("src");
+      lbImg.alt = img.alt;
+      lbClient.textContent = card.getAttribute("data-client-name");
+      lbTitle.textContent = card.getAttribute("data-title");
+      lbCount.textContent = (current + 1) + " / " + list.length;
+      var single = list.length < 2;
+      prevBtn.style.display = single ? "none" : "";
+      nextBtn.style.display = single ? "none" : "";
+      [current - 1, current + 1].forEach(function (n) {
+        var c = list[(n + list.length) % list.length];
+        if (c) { var pre = new Image(); pre.src = c.querySelector("img").getAttribute("src"); }
+      });
+    }
+    function open(card) {
+      lastFocus = card;
+      lb.hidden = false;
+      document.documentElement.classList.add("lb-lock");
+      show(visibleCards().indexOf(card));
+      window.requestAnimationFrame(function () { lb.classList.add("open"); });
+      closeBtn.focus();
+    }
+    function close() {
+      lb.classList.remove("open");
+      document.documentElement.classList.remove("lb-lock");
+      window.setTimeout(function () { lb.hidden = true; }, 300);
+      if (lastFocus) lastFocus.focus();
+    }
+    cards.forEach(function (card) {
+      card.addEventListener("click", function () { open(card); });
+    });
+    closeBtn.addEventListener("click", close);
+    prevBtn.addEventListener("click", function () { show(current - 1); });
+    nextBtn.addEventListener("click", function () { show(current + 1); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (lb.hidden) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") show(current - 1);
+      else if (e.key === "ArrowRight") show(current + 1);
+    });
+    var touchX = null;
+    lb.addEventListener("touchstart", function (e) { touchX = e.changedTouches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", function (e) {
+      if (touchX === null) return;
+      var dx = e.changedTouches[0].clientX - touchX;
+      touchX = null;
+      if (Math.abs(dx) > 48) show(current + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  })();
+</script>
+
+<script>
+  (function () {
+    "use strict";
+    /* Video gallery: category filter + lightbox player.
+       Posters only in the grid — no video bytes load until a card is tapped.
+       Playback starts from that tap (with sound and native controls);
+       prev/next move within the currently chosen category. */
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".video-card"));
+    var filterBtns = document.querySelectorAll(".video-filters button");
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var f = btn.getAttribute("data-vfilter");
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        var shown = 0;
+        cards.forEach(function (card) {
+          var show = f === "all" || card.getAttribute("data-category") === f;
+          card.hidden = !show;
+          card.classList.remove("pop");
+          if (show) {
+            card.classList.add("in");
+            void card.offsetWidth;
+            card.style.animationDelay = (shown * 0.06) + "s";
+            card.classList.add("pop");
+            shown++;
+          }
+        });
+      });
+    });
+
+    var lb = document.getElementById("video-lightbox");
+    if (!lb || !cards.length) return;
+    var video = document.getElementById("vlb-video");
+    var lbClient = document.getElementById("vlb-client");
+    var lbTitle = document.getElementById("vlb-title");
+    var lbCount = document.getElementById("vlb-count");
+    var closeBtn = lb.querySelector(".lb-close");
+    var prevBtn = lb.querySelector(".lb-prev");
+    var nextBtn = lb.querySelector(".lb-next");
+    var current = 0;
+    var lastFocus = null;
+
+    function visibleCards() {
+      return cards.filter(function (c) { return !c.hidden; });
+    }
+    function show(i) {
+      var list = visibleCards();
+      if (!list.length) return;
+      current = (i + list.length) % list.length;
+      var card = list[current];
+      video.pause();
+      video.poster = card.getAttribute("data-poster");
+      video.src = card.getAttribute("data-video");
+      video.load();
+      lbClient.textContent = card.getAttribute("data-category-name") + " · " + card.getAttribute("data-client-name");
+      lbTitle.textContent = card.getAttribute("data-title");
+      lbCount.textContent = (current + 1) + " / " + list.length;
+      var single = list.length < 2;
+      prevBtn.style.display = single ? "none" : "";
+      nextBtn.style.display = single ? "none" : "";
+      var playPromise = video.play();
+      if (playPromise && playPromise.catch) {
+        playPromise.catch(function () { /* controls stay visible; tap play */ });
+      }
+    }
+    function open(card) {
+      lastFocus = card;
+      lb.hidden = false;
+      document.documentElement.classList.add("lb-lock");
+      show(visibleCards().indexOf(card));
+      window.requestAnimationFrame(function () { lb.classList.add("open"); });
+      closeBtn.focus();
+    }
+    function close() {
+      lb.classList.remove("open");
+      document.documentElement.classList.remove("lb-lock");
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+      window.setTimeout(function () { lb.hidden = true; }, 300);
+      if (lastFocus) lastFocus.focus();
+    }
+    cards.forEach(function (card) {
+      card.addEventListener("click", function () { open(card); });
+    });
+    closeBtn.addEventListener("click", close);
+    prevBtn.addEventListener("click", function () { show(current - 1); });
+    nextBtn.addEventListener("click", function () { show(current + 1); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (lb.hidden) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft") show(current - 1);
+      else if (e.key === "ArrowRight") show(current + 1);
+    });
   })();
 </script>
 </body>
